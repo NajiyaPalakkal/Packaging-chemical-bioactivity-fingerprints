@@ -43,7 +43,7 @@ For 12 chemicals used in food packaging, how often are they active in public cel
 - BHT passes it for aromatase (38%) and oxidative stress (67%).
 - DEP, DEHA, benzophenone and ATBC are close to zero on almost all pathways.
 
-**Interpretation:** the estrogen receptor pathway is shared by five of the twelve chemicals, so this group is a candidate for combined (mixture) assessment rather than chemical-by-chemical assessment. Other pathways are driven mostly by a single chemical.
+**Interpretation:** the estrogen receptor pathway is shared by five of the twelve chemicals, so this group is a candidate for combined (mixture) assessment rather than chemical-by-chemical assessment. Other pathways are contribute mostly by a single chemical. The estrogen receptor group was stable for Bisphenol A, Bisphenol S and BBP across thresholds of 20 to 40%; Bisphenol F and DnBP are borderline members.
 
 ## Limitations
 - Assays were selected by keywords in assay names, not by confirmed data source or assay design, so some included assays may not measure the pathway as intended. The data are not restricted to Tox21.
@@ -51,7 +51,7 @@ For 12 chemicals used in food packaging, how often are they active in public cel
 - Results include repeated samples and multiple versions of the same assay, so percentages are rough scores, not independent measurements.
 - Bisphenol A has far more test results (5,223) than other chemicals (for example Bisphenol F, 873), which affects comparisons.
 - Aromatase (5 different tests) and oxidative stress (3 different tests) rest on very few assays. Five of the 144 chemical-pathway cells are based on fewer than 5 results.
-- The 30% threshold is arbitrary and was not tested for sensitivity.
+- The 30% threshold is arbitrary. It was tested at 20% and 40%: Bisphenol A, Bisphenol S and BBP were estrogen-receptor active at all three thresholds, while Bisphenol F (39%) and DnBP (31%) were included only at 30% or below. Mitochondrial membrane potential was consistently flagged for Bisphenol A and Bisphenol F.
 - Percent active shows how often a chemical was active, not how potent it is, and no exposure information is used. This is not a risk assessment.
 - Only 12 chemicals were chosen; they are not an exhaustive list of food-packaging chemicals.
 
